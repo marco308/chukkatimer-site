@@ -34,7 +34,7 @@ A timer that knows polo's rules rather than a general stopwatch: 7-minute chukka
 - Game Mode: team names, colours, handicaps, scores per chukka.
 - Club Chukkas: rotating sides, "now and up next", find-me, from a chukka sheet.
 - Live sharing by link and QR code; no app needed to view.
-- No account required; works offline; App Store privacy label is "Data not collected".
+- No account required; the timer and game mode work offline. Shared games, club data and scanned sheets go to the server, so never say "no data collected"; `privacy.html` is the policy, and the app and the live board link to it.
 - Web surfaces have no build step and no JS framework today.
 - App needs Dynamic Type, dark mode, and legible timer numerals (tabular figures).
 - Terminology: UI copy says "players", never "riders". A polo mallet is about 5.5:1 shaft to head.
