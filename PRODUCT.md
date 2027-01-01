@@ -8,13 +8,13 @@ web
 
 ## Users
 
-Primary (confirmed 2026-11-14): club timekeepers. Whoever runs the clock and bell at club chukkas and matches, often a volunteer, groom or club manager standing at the pitch side, outdoors, frequently one-handed and in direct sunlight.
+Primary (agreed 2027-01-01): the organiser of a club's chukkas, who collects names in WhatsApp, makes the chukka sheet and gets asked "when am I on?". Next, club timekeepers. Whoever runs the clock and bell at club chukkas and matches, often a volunteer, groom or club manager standing at the pitch side, outdoors, frequently one-handed and in direct sunlight.
 
 Other audiences: players organising their own practice chukkas; umpires; spectators and families following a match on the live board from the sideline or from home.
 
 ## Product Purpose
 
-ChukkaTimer times polo chukkas and runs a polo match from a phone: countdown with the 30-second warning bell and end-of-chukka bell, extra time, score, handicap goals, and chukka-by-chukka history. Success is a timekeeper who can run a session without a separate stopwatch, bell and score sheet, and spectators who can follow without asking.
+ChukkaTimer runs a club's chukkas, from the WhatsApp message to the last bell: one link for sign-up, a suggested chukka sheet, and the clock at the pitch. It also runs a match or a single chukka from a phone: countdown with the 30-second warning bell and end-of-chukka bell, extra time, score, handicap goals. Success is a timekeeper who can run a session without a separate stopwatch, bell and score sheet, and spectators who can follow without asking.
 
 ## Positioning
 
@@ -31,7 +31,7 @@ A timer that knows polo's rules rather than a general stopwatch: 7-minute chukka
 ## Capabilities and Constraints
 
 - Chukka length 1–15 minutes, extra time 0–60 seconds, choice of three bell sounds.
-- Game Mode: team names, colours, handicaps, scores per chukka.
+- Game Mode: team names, colours, handicaps, the running score (not kept per chukka).
 - Club Chukkas: rotating sides, "now and up next", find-me, from a chukka sheet.
 - Live sharing by link and QR code; no app needed to view.
 - No account required; the timer and game mode work offline. Shared games, club data and scanned sheets go to the server, so never say "no data collected"; `privacy.html` is the policy, and the app and the live board link to it.
@@ -53,7 +53,8 @@ Owner's taste, as it turned out for the logo: simple, flat and well drawn. Rende
 
 ## Evidence on Hand
 
-- App and live-board screenshots: `assets/shot-*.png`.
+- Pictures (January 2027, app version 4.8, made-up club and players): `assets/step-*.webp`, `assets/app-*.webp`, `assets/match-live.webp`.
+- The copy was written by Claude Opus 5.5 from a list of checked facts; the Contact paragraph is the owner's own words. Two notes about version 4.8 in `index.html` are to be deleted once it is in the App Store.
 - Logo and icons: `assets/logo.svg`, `assets/logo-on-green.svg`, `assets/favicon-32.png`, `assets/apple-touch-icon.png`, `assets/icon.png`.
 - No testimonials, customer names, usage numbers or press exist; do not invent any.
 
