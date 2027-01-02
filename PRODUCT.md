@@ -54,7 +54,7 @@ Owner's taste, as it turned out for the logo: simple, flat and well drawn. Rende
 ## Evidence on Hand
 
 - Pictures (January 2027, app version 4.8, made-up club and players): `assets/step-*.webp`, `assets/app-*.webp`, `assets/match-live.webp`.
-- The copy was written by Claude Opus 5.5 from a list of checked facts; the Contact paragraph is the owner's own words. Two notes about version 4.8 in `index.html` are to be deleted once it is in the App Store.
+- The copy was written by Claude Opus 5.5 from a list of checked facts; the Contact paragraph is the owner's own words.
 - Logo and icons: `assets/logo.svg`, `assets/logo-on-green.svg`, `assets/favicon-32.png`, `assets/apple-touch-icon.png`, `assets/icon.png`.
 - No testimonials, customer names, usage numbers or press exist; do not invent any.
 
